@@ -10,6 +10,7 @@ import Pests from "./pages/Pests";
 import FieldEdge from "./pages/FieldEdge";
 import Organic from "./pages/Organic";
 import Reports from "./pages/Reports";
+import Map from  "./pages/Map" 
 
 const queryClient = new QueryClient();
 
@@ -27,6 +28,7 @@ const App = () => (
           <Route path="/field-edge" element={<FieldEdge />} />
           <Route path="/organic" element={<Organic />} />
           <Route path="/reports" element={<Reports />} />
+          <Route path="/map" element={<Map/>} />
         </Routes>
       </BrowserRouter>
     </TooltipProvider>
