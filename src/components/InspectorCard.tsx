@@ -39,7 +39,7 @@ export default function InspectorCard({ inspector }: InspectorCardProps) {
               </div>
             </div>
             
-            <Button variant="outline" className="w-full">
+            <Button variant="outline" className="w-full border-grey-500">
               Batafsil ma'lumot
             </Button>
           </div>
